@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROCSAC Accounting Consultants &amp; Risk Management</title>
+<meta name="description" content="ROCSAC Accounting Consultants and Risk Management: audit, accounting, tax, risk, corporate finance, SME support, village banking and debt collection services across Malawi.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#223d36;--green-2:#2d4f46;--orange:#cf7522;--orange-soft:#f2c79a;--cream:#f6f1ea;--ink:#1d2623;--muted:#56625e;--line:#e4dccf}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;margin:0;color:var(--green)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,16px)}
+section{padding:clamp(56px,8vw,96px) 0}
+.eyebrow{color:var(--orange);font-weight:600;font-size:14px;margin:0 0 8px}
+.lead{color:var(--muted);font-size:18px;max-width:62ch;margin:14px 0 0}
+h2{font-size:clamp(30px,4vw,44px)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--green);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:40px;height:40px;background:#fff;border-radius:8px;padding:3px;object-fit:contain}
+.brand b{font-family:Fraunces,Georgia,serif;font-size:21px;letter-spacing:.06em;color:#fff}
+nav{display:flex;gap:4px;align-items:center}
+nav a{text-decoration:none;color:#e9efe9;font-size:15px;padding:10px 12px;border-radius:6px}
+nav a:hover{background:var(--green-2)}
+nav a.cta{background:var(--orange);color:#fff;font-weight:600;margin-left:6px}
+nav a.cta:hover{background:#b9661b}
+.menu{display:none;background:none;border:1px solid #5c7a71;color:#fff;border-radius:6px;font:inherit;padding:8px 12px;min-height:44px;cursor:pointer}
+@media(max-width:860px){
+  .menu{display:block}
+  nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--green);flex-direction:column;align-items:stretch;padding:8px max(5vw,16px) 16px}
+  nav.open{display:flex}
+  nav a{padding:12px}
+  nav a.cta{margin:6px 0 0;text-align:center}
+}
+
+/* hero */
+.hero{background:var(--green);color:#fff;padding:clamp(56px,9vw,110px) 0 clamp(64px,9vw,110px);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;border:56px solid var(--orange);border-radius:50%;opacity:.9}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(40px,6vw,68px);line-height:1.02}
+.hero .tag{color:var(--orange-soft);font-family:Fraunces,Georgia,serif;font-size:clamp(20px,2.4vw,28px);margin:14px 0 0}
+.hero p.sub{color:#d6e0db;font-size:18px;max-width:56ch;margin:18px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;border:0;cursor:pointer;font-family:inherit}
+.btn.primary{background:var(--orange);color:#fff}
+.btn.primary:hover{background:#b9661b}
+.btn.ghost{border:1.5px solid #8fa79f;color:#fff}
+.btn.ghost:hover{background:var(--green-2)}
+.hero-card{background:#fff;border-radius:14px;padding:26px;color:var(--ink);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero-card img{width:120px;margin:0 auto 10px}
+.hero-card ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.hero-card li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.hero-card li::before{content:"";flex:none;width:9px;height:9px;margin-top:8px;background:var(--orange)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero::after{width:300px;height:300px;border-width:40px;right:-120px;top:-120px}}
+
+/* about */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.stat{background:var(--cream);border-radius:10px;padding:22px}
+.stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:40px;color:var(--orange);line-height:1}
+.stat span{color:var(--muted);font-size:14px}
+.mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.mv div{background:var(--green);color:#fff;border-radius:10px;padding:26px}
+.mv p{margin:6px 0 0;font-family:Fraunces,Georgia,serif;font-size:20px;line-height:1.35}
+.mv small{color:var(--orange-soft);font-weight:600;font-size:13px}
+.values{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.values span{border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px}
+.values b{color:var(--green)}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.mv{grid-template-columns:1fr}}
+
+/* services */
+#services{background:var(--cream)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.svc{background:#fff;border-radius:10px;padding:24px;border-top:4px solid var(--orange);display:flex;flex-direction:column}
+.svc .n{font-family:Fraunces,Georgia,serif;color:var(--orange);font-weight:700}
+.svc h3{font-size:22px;margin:2px 0 12px}
+.svc ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:15px;color:#3a4542}
+.svc li{display:flex;gap:9px}
+.svc li::before{content:"";flex:none;width:7px;height:7px;margin-top:9px;background:var(--orange)}
+.svc .ask{margin-top:auto;padding-top:16px;font-weight:600;color:var(--green);font-size:15px;text-decoration:none}
+.svc .ask:hover{color:var(--orange)}
+.svc.new{border-top-color:var(--green)}
+.svc.new .n::after{content:" · New";color:var(--green);font-family:Inter,sans-serif;font-size:13px;font-weight:600}
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+
+/* clients */
+.clients{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:24px}
+th{background:var(--green);color:#fff;text-align:left;padding:10px 14px;font-weight:600;font-size:13px}
+td{padding:10px 14px;border-bottom:1px solid var(--line)}
+td:first-child{font-weight:600}
+td:last-child{color:var(--muted)}
+.why{display:grid;gap:12px;margin-top:24px}
+.why div{background:var(--cream);border-radius:10px;padding:16px 18px}
+.why b{font-family:Fraunces,Georgia,serif;color:var(--green);font-size:18px}
+.why p{margin:4px 0 0;color:var(--muted);font-size:15px}
+@media(max-width:860px){.clients{grid-template-columns:1fr}}
+@media(max-width:520px){th:last-child,td:last-child{display:none}}
+
+/* team */
+#team{background:var(--green);color:#fff}
+#team h2{color:#fff}
+#team .lead{color:#cfdad5}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.person{background:var(--green-2);border-radius:12px;overflow:hidden}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:top}
+.person div{padding:18px 20px 22px}
+.person h3{color:#fff;font-size:22px}
+.person .role{color:var(--orange-soft);font-weight:600;font-size:13px;margin:4px 0 2px}
+.person .cred{color:#b9c8c2;font-size:14px;margin:0 0 10px}
+.person p{margin:0;color:#dfe7e3;font-size:15px}
+@media(max-width:860px){.team{grid-template-columns:1fr;max-width:520px}}
+
+/* enquiry */
+#enquiry{background:var(--cream)}
+.enq{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:40px;align-items:start}
+.contact{display:grid;gap:14px;margin-top:26px}
+.contact div{background:#fff;border-radius:10px;padding:16px 18px;border-left:4px solid var(--orange)}
+.contact small{display:block;color:var(--orange);font-weight:600;font-size:13px}
+.contact a,.contact span{font-family:Fraunces,Georgia,serif;font-size:19px;color:var(--green);text-decoration:none;overflow-wrap:anywhere}
+form{background:#fff;border-radius:14px;padding:clamp(20px,3vw,34px);box-shadow:0 10px 30px rgba(34,61,54,.08)}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px;color:var(--green)}
+label i{color:var(--orange);font-style:normal}
+.f{margin-bottom:14px}
+input,select,textarea{width:100%;font:16px/1.4 Inter,"Segoe UI",sans-serif;padding:12px 14px;border:1.5px solid #d7cfc2;border-radius:8px;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:140px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--orange-soft);border-color:var(--orange)}
+.hp{position:absolute;left:-9999px}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.status{margin-top:14px;padding:14px 16px;border-radius:8px;font-size:15px;display:none}
+.status.ok{display:block;background:#e5f1ea;color:#1f4d36}
+.status.err{display:block;background:#fbe9e4;color:#7a2a17}
+button[disabled]{opacity:.6;cursor:wait}
+@media(max-width:860px){.enq{grid-template-columns:1fr}}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+
+/* floating enquiry tab */
+.tab{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:30;background:var(--orange);color:#fff;text-decoration:none;font-weight:600;font-size:15px;writing-mode:vertical-rl;padding:16px 10px;border-radius:8px 0 0 8px;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+.tab:hover{background:#b9661b}
+@media(max-width:620px){.tab{writing-mode:horizontal-tb;top:auto;bottom:16px;right:16px;transform:none;border-radius:999px;padding:14px 20px}}
+
+footer{background:#172a25;color:#b9c8c2;padding:28px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="ROCSAC logo"><b>ROCSAC</b></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#clients">Clients</a>
+      <a href="#team">Team</a>
+      <a class="cta" href="#enquiry">Enquiry</a>
+    </nav>
+  </div>
+</header>
+
+<a class="tab" href="#enquiry">Send an enquiry</a>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="color:var(--orange-soft)">Accounting Consultants &amp; Risk Management</p>
+        <h1>Clarity in your numbers.</h1>
+        <p class="tag">Confidence in every decision.</p>
+        <p class="sub">Trusted accounting, audit, risk and advisory services for businesses, institutions, village banking groups and individuals across Malawi, since 2020.</p>
+        <div class="btns">
+          <a class="btn primary" href="#enquiry">Make an enquiry</a>
+          <a class="btn ghost" href="#services">View our services</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="assets/logo.png" alt="">
+        <h3 style="text-align:center;font-size:22px">One firm, end to end</h3>
+        <ul>
+          <li>Audit, accounting, tax and payroll</li>
+          <li>Risk management and corporate finance</li>
+          <li>SME support and village banking</li>
+          <li>Debt collection and recovery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="eyebrow">About us</p>
+      <h2>Who we are</h2>
+      <p class="lead">ROCSAC Accounting Consultants and Risk Management is a Malawian advisory firm that helps businesses, institutions and individuals take control of their finances, manage risk and grow with confidence. Since 2020 we have grown into a trusted partner for organisations across the public sector, retail, agriculture, construction, legal services and the non-profit sector.</p>
+      <div class="stats">
+        <div class="stat"><b>2020</b><span>Established</span></div>
+        <div class="stat"><b>35+</b><span>Years of combined leadership experience</span></div>
+        <div class="stat"><b>9</b><span>Integrated service lines</span></div>
+        <div class="stat"><b>6+</b><span>Sectors served</span></div>
+      </div>
+      <div class="mv">
+        <div><small>Our mission</small><p>To provide exceptional financial services and risk management solutions that foster stability, growth and long-term success for our clients.</p></div>
+        <div><small>Our vision</small><p>To be a trusted global leader in financial services and risk management, recognised for our integrity, innovation and commitment to excellence.</p></div>
+      </div>
+      <div class="values">
+        <span><b>Integrity</b></span><span><b>Innovation</b></span><span><b>Client-centricity</b></span><span><b>Excellence</b></span><span><b>Sustainability</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>Our services</h2>
+      <p class="lead">From keeping your books accurate and compliant to recovering money you are owed, we shape every solution around you.</p>
+      <div class="grid" id="svcGrid"></div>
+    </div>
+  </section>
+
+  <section id="clients">
+    <div class="wrap clients">
+      <div>
+        <p class="eyebrow">Who we serve</p>
+        <h2>Clients &amp; sectors</h2>
+        <table>
+          <thead><tr><th>Client</th><th>Sector</th></tr></thead>
+          <tbody>
+            <tr><td>Prison Services (Balaka)</td><td>Public sector &amp; government</td></tr>
+            <tr><td>CCJP Dedza</td><td>Non-governmental organisation</td></tr>
+            <tr><td>BNG Electrical Contractor Limited</td><td>Construction &amp; engineering</td></tr>
+            <tr><td>Mareml Aglo Dealers Limited</td><td>Agriculture &amp; agro-processing</td></tr>
+            <tr><td>Romajo General Dealers</td><td>Retail &amp; trading</td></tr>
+            <tr><td>Nandi Shopping Centre</td><td>Retail &amp; trading</td></tr>
+            <tr><td>Roberts and Rexis Law Firm</td><td>Legal services</td></tr>
+            <tr><td>Meat Palace</td><td>Small &amp; medium enterprise</td></tr>
+            <tr><td>R &amp; M Suppliers</td><td>Small &amp; medium enterprise</td></tr>
+            <tr><td>Butterfly Foundation</td><td>Non-profit</td></tr>
+            <tr><td>Safe Path Development Organisation</td><td>Non-profit</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <p class="eyebrow">The ROCSAC difference</p>
+        <h2>Why choose us</h2>
+        <div class="why">
+          <div><b>Proven track record</b><p>Consistent results in accounting, audit and risk management since 2020.</p></div>
+          <div><b>Tailored solutions</b><p>Every engagement is built around your goals, size and sector.</p></div>
+          <div><b>Modern tools</b><p>Analytics that make your numbers clearer and faster.</p></div>
+          <div><b>Ethical &amp; sustainable</b><p>Integrity in everything we sign our name to.</p></div>
+          <div><b>Fair, transparent fees</b><p>Professional expertise at fees agreed upfront.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <p class="eyebrow" style="color:var(--orange-soft)">Our people</p>
+      <h2>Leadership team</h2>
+      <p class="lead">Professional accreditation, advanced academic expertise and hands-on experience, backed by a team holding BAC, MCom, IFoA and ACCA qualifications.</p>
+      <div class="team">
+        <div class="person"><img src="assets/samuel.jpg" alt="Samuel Chuma"><div><h3>Samuel Chuma</h3><p class="role">Partner · Chartered Actuary</p><p class="cred">Actuarial Science · 5 years’ experience</p><p>Specialist in quantitative risk analysis, financial modelling and product valuation.</p></div></div>
+        <div class="person"><img src="assets/ronard.jpg" alt="Ronard J. Chikabadwa"><div><h3>Ronard J. Chikabadwa</h3><p class="role">Partner</p><p class="cred">MCom · CIMA · ICAM · 17 years’ experience</p><p>Financial management, accounting, payroll, tax advisory and policy development.</p></div></div>
+        <div class="person"><img src="assets/simon.jpg" alt="Simon Pinto"><div><h3>Simon Pinto</h3><p class="role">Auditor &amp; Accountant</p><p class="cred">Bachelor’s Degree · Internal Audit Certificate · 13 years’ experience</p><p>Leads ROCSAC’s assurance and accounting work, keeping client records compliant and reliable.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="enquiry">
+    <div class="wrap enq">
+      <div>
+        <p class="eyebrow">Enquiry</p>
+        <h2>Let’s build a secure future together</h2>
+        <p class="lead">Tell us what you need and we’ll reply by email or phone, usually within one working day.</p>
+        <div class="contact">
+          <div><small>Call</small><a href="tel:+265999319415">+265 999 319 415</a></div>
+          <div><small>Email</small><a href="mailto:ronardmuda@gmail.com">ronardmuda@gmail.com</a></div>
+          <div><small>Visit / write</small><span>P.O. Box 2479, Blantyre, Malawi</span></div>
+          <div><small>Offices</small><span>Blantyre · Lilongwe · Zomba</span></div>
+        </div>
+      </div>
+
+      <form id="enqForm" novalidate>
+        <div class="row">
+          <div class="f"><label for="name">Full name <i>*</i></label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="f"><label for="org">Organisation</label><input id="org" name="organisation" autocomplete="organization"></div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="email">Email <i>*</i></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="f"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+        </div>
+        <div class="f"><label for="service">Service you’re interested in</label><select id="service" name="service"></select></div>
+        <div class="f"><label for="message">Your message <i>*</i></label><textarea id="message" name="message" required placeholder="Tell us about your organisation and what you need help with."></textarea></div>
+        <input class="hp" type="text" name="_honey" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn primary" type="submit" id="sendBtn">Send enquiry</button>
+        <p class="note">Your enquiry goes straight to ROCSAC at ronardmuda@gmail.com.</p>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> ROCSAC Accounting Consultants and Risk Management</span>
+    <span>Clarity in your numbers. Confidence in every decision.</span>
+  </div>
+</footer>
+
+<script>
+{
+  const ENQUIRY_EMAIL = 'ronardmuda@gmail.com';
+  const services = [
+    ['01','Audit & Assurance',['External audit','Internal audit','Internal control implementation and monitoring','Risk and compliance audits']],
+    ['02','Financial Planning & Advisory',['Personalised financial planning','Wealth management','Investment advisory and investment decisions']],
+    ['03','Risk Management',['Enterprise risk assessment','Business continuity planning','Fraud detection and prevention']],
+    ['04','Corporate Finance',['Mergers and acquisitions advisory','Debt restructuring','Capital raising']],
+    ['05','Accounting, Tax & Compliance',['Accounting and financial reporting','Tax advisory','Payroll services','Regulatory reporting']],
+    ['06','Business & Technology Solutions',['Financial modelling and analytics','Microsoft Excel, PowerPoint and Word training','HR policy development']],
+    ['07','SME Business Support',['Bookkeeping, management and year-end accounts','VAT, PAYE and income tax returns','Monthly payroll, payslips and statutory deductions','Budgets and cash-flow forecasts','Loan-ready accounts and support raising capital'],true],
+    ['08','Village Banking Services',['Record keeping for savings, loans, repayments and fines','Group cycle accounts members can trust','Interest and profit calculated correctly','Fair share-out payouts with member statements','Bookkeeping training for group officers'],true],
+    ['09','Debt Collection & Recovery',['Commercial debt recovery for unpaid invoices','Loan and credit recovery for SACCOs, MFIs and lenders','Debtor tracing','Demand notices and support for legal recovery'],true]
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  document.getElementById('svcGrid').innerHTML = services.map(([n,t,items,isNew]) =>
+    `<article class="svc${isNew?' new':''}"><span class="n">${n}</span><h3>${esc(t)}</h3><ul>${items.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><a class="ask" href="#enquiry" data-svc="${esc(t)}">Enquire about this →</a></article>`).join('');
+
+  const sel = document.getElementById('service');
+  sel.innerHTML = '<option value="">Select a service (optional)</option>' + services.map(s=>`<option>${esc(s[1])}</option>`).join('') + '<option>Other / not sure</option>';
+  document.getElementById('svcGrid').addEventListener('click', e => {
+    const a = e.target.closest('[data-svc]'); if (a) sel.value = a.dataset.svc;
+  });
+
+  const nav = document.getElementById('nav'), mb = document.getElementById('menuBtn');
+  mb.addEventListener('click', () => { const o = nav.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); mb.setAttribute('aria-expanded', false); } });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const form = document.getElementById('enqForm'), status = document.getElementById('status'), btn = document.getElementById('sendBtn');
+  const show = (cls, html) => { status.className = 'status ' + cls; status.innerHTML = html; };
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    if (document.getElementById('hp').value) return;
+    const d = Object.fromEntries(new FormData(form));
+    delete d._honey;
+    if (!d.name.trim() || !d.message.trim() || !/^\S+@\S+\.\S+$/.test(d.email)) {
+      show('err', 'Please enter your name, a valid email address and a message.'); return;
+    }
+    btn.disabled = true; btn.textContent = 'Sending…';
+    const payload = { ...d, _subject: 'New website enquiry: ' + (d.service || 'General') + ' from ' + d.name, _template: 'table', _replyto: d.email, _captcha: 'false' };
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/' + ENQUIRY_EMAIL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || 'send failed');
+      form.reset();
+      show('ok', '<b>Thank you!</b> Your enquiry has been sent. We’ll be in touch shortly.');
+    } catch (err) {
+      const body = `Name: ${d.name}\nOrganisation: ${d.organisation}\nEmail: ${d.email}\nPhone: ${d.phone}\nService: ${d.service}\n\n${d.message}`;
+      const href = 'mailto:' + ENQUIRY_EMAIL + '?subject=' + encodeURIComponent('Website enquiry from ' + d.name) + '&body=' + encodeURIComponent(body);
+      show('err', 'Sorry, we couldn’t send your enquiry just now. <a href="' + href + '">Email it to us instead</a> or call +265 999 319 415.');
+    } finally { btn.disabled = false; btn.textContent = 'Send enquiry'; }
+  });
+}
+</script>
+</body>
+</html>
