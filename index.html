@@ -58,20 +58,10 @@ nav .cta:hover{background:#ffad3a}
 .hero .wrap>div{container-type:inline-size}
 .hero h1{font-size:23cqw;line-height:.9;letter-spacing:.01em;margin-left:-.015em}
 .hero .firm{font-size:clamp(18px,1.8vw,22px);font-weight:600;margin-top:14px}
-.hero .tag{font:400 clamp(25px,3vw,38px)/1.2 var(--display);color:var(--gold-soft);margin-top:26px}
+.hero .tag{font:400 clamp(25px,3vw,38px)/1.2 var(--display);color:var(--gold-soft)}
 .hero .tag span{display:block}
 .hero .sub{color:#d5e4f4;font-size:19px;max-width:50ch;margin:18px 0 30px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.faces{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;text-decoration:none}
-.faces .p{display:block;align-self:start}
-.faces .p:nth-child(1){margin-top:56px}
-.faces .p:nth-child(3){margin-top:28px}
-.faces img{width:100%;aspect-ratio:5/9;object-fit:cover;border-radius:4px}
-.faces .s img{object-position:33% 0}
-.faces .r img{object-position:50% 0}
-.faces .o img{object-position:24% 0}
-.faces b{display:block;font-weight:600;font-size:16px;line-height:1.25;margin-top:10px}
-.faces small{font-size:14px;color:#b9d0ea}
 
 .need{margin-top:clamp(-120px,-9vw,-90px);position:relative;z-index:2}
 .panel{background:#fff;border-radius:8px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);overflow:hidden;box-shadow:0 24px 60px -24px rgba(7,37,73,.45)}
@@ -110,7 +100,7 @@ nav .cta:hover{background:#ffad3a}
 #team h2{color:#fff}
 #team .lead{color:#d5e4f4}
 .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:48px}
-.team img{width:112px;height:112px;object-fit:cover;object-position:top;border-radius:4px}
+.team img{width:100%;max-width:360px;aspect-ratio:4/5;object-fit:cover;object-position:50% 0;border-radius:6px}
 .team h3{font:400 27px/1.15 var(--display);margin-top:18px}
 .team .role{color:var(--gold-soft);font-weight:600;margin-top:4px}
 .team .cred{color:#b9d0ea;margin:10px 0;font-size:16px}
@@ -161,8 +151,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
   nav a{padding:13px 12px}
   nav .cta{margin:8px 0 0;text-align:center}
   .hero .wrap,.panel,.two,.why,.enq{grid-template-columns:minmax(0,1fr)}
-  .faces .p:nth-child(n){margin-top:0}
-  .faces img{aspect-ratio:3/4}
   .answer{min-height:0}
   .sgroup{grid-template-columns:minmax(0,1fr);gap:0}
   .team{grid-template-columns:minmax(0,1fr)}
@@ -205,6 +193,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <div>
         <h1>ROCSAC</h1>
         <p class="firm">Accounting Consultants &amp; Risk Management</p>
+      </div>
+      <div>
         <p class="tag"><span>Clarity in your numbers.</span> <span>Confidence in every decision.</span></p>
         <p class="sub">We handle audit, accounting, tax, payroll and debt recovery for businesses, NGOs, village banks and individuals across Malawi.</p>
         <div class="btns">
@@ -212,11 +202,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
           <a class="btn ghost" href="tel:+265999319415">Call +265 999 319 415</a>
         </div>
       </div>
-      <a class="faces" href="#team" aria-label="Meet the team: Samuel Chuma, Ronard J. Chikabadwa and Simon Pinto">
-        <span class="p s"><img src="assets/samuel.jpg" alt=""><b>Samuel Chuma</b><small>Partner</small></span>
-        <span class="p r"><img src="assets/ronard.jpg" alt=""><b>Ronard J. Chikabadwa</b><small>Partner</small></span>
-        <span class="p o"><img src="assets/simon.jpg" alt=""><b>Simon Pinto</b><small>Auditor</small></span>
-      </a>
     </div>
   </section>
 
@@ -268,9 +253,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
       <h2>Meet the leadership team</h2>
       <p class="lead">Professional accreditation and hands-on experience, backed by a team holding BAC, MCom, IFoA and ACCA qualifications.</p>
       <div class="team">
-        <div><img src="assets/samuel.jpg" alt="Samuel Chuma"><h3>Samuel Chuma</h3><p class="role">Partner, Chartered Actuary</p><p class="cred">Actuarial Science, 5 years’ experience</p><p>Specialist in quantitative risk analysis, financial modelling and product valuation.</p></div>
+        <div><img src="assets/samuel.jpg" alt="Samuel Chuma" style="object-position:12% 0"><h3>Samuel Chuma</h3><p class="role">Partner, Chartered Actuary</p><p class="cred">Actuarial Science, 5 years’ experience</p><p>Specialist in quantitative risk analysis, financial modelling and product valuation.</p></div>
         <div><img src="assets/ronard.jpg" alt="Ronard J. Chikabadwa"><h3>Ronard J. Chikabadwa</h3><p class="role">Partner</p><p class="cred">MCom, CIMA, ICAM, 17 years’ experience</p><p>Financial management, accounting, payroll, tax advisory and policy development.</p></div>
-        <div><img src="assets/simon.jpg" alt="Simon Pinto"><h3>Simon Pinto</h3><p class="role">Auditor and Accountant</p><p class="cred">Bachelor’s Degree, Internal Audit Certificate, 13 years’ experience</p><p>Leads ROCSAC’s assurance and accounting work, keeping client records compliant and reliable.</p></div>
+        <div><img src="assets/simon.jpg" alt="Simon Pinto" style="object-position:0 0"><h3>Simon Pinto</h3><p class="role">Auditor and Accountant</p><p class="cred">Bachelor’s Degree, Internal Audit Certificate, 13 years’ experience</p><p>Leads ROCSAC’s assurance and accounting work, keeping client records compliant and reliable.</p></div>
       </div>
     </div>
   </section>
