@@ -371,8 +371,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     }
     btn.disabled = true; btn.textContent = 'Sending…';
     const payload = { ...d, _subject: 'New website enquiry: ' + (d.service || 'General') + ' from ' + d.name, _template: 'table', _replyto: d.email, _captcha: 'false' };
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 12000);
     try {
-      const r = await fetch('https://formsubmit.co/ajax/' + ENQUIRY_EMAIL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload) });
+      const r = await fetch('https://formsubmit.co/ajax/' + ENQUIRY_EMAIL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(payload), signal: ctl.signal });
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || 'send failed');
       form.reset();
@@ -380,8 +381,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     } catch (err) {
       const body = `Name: ${d.name}\nOrganisation: ${d.organisation}\nEmail: ${d.email}\nPhone: ${d.phone}\nService: ${d.service}\n\n${d.message}`;
       const href = 'mailto:' + ENQUIRY_EMAIL + '?subject=' + encodeURIComponent('Website enquiry from ' + d.name) + '&body=' + encodeURIComponent(body);
-      show('err', 'Sorry, we couldn’t send your enquiry just now. <a href="' + href + '">Email it to us instead</a> or call +265 999 319 415.');
-    } finally { btn.disabled = false; btn.textContent = 'Send enquiry'; }
+      show('err', 'We couldn’t confirm that your enquiry was sent. Your details are still in the form. Please <a href="' + href + '">send it by email instead</a> or call <a href="tel:+265999319415">+265 999 319 415</a>.');
+    } finally { clearTimeout(timer); btn.disabled = false; btn.textContent = 'Send enquiry'; }
   });
 }
 </script>
